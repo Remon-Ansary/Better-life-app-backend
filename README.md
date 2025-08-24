@@ -32,7 +32,13 @@ npm install
 
 ### 2. Environment Setup
 
-Copy `.env` file and update with your values:
+Copy the example environment file and update with your values:
+
+```bash
+cp .env.example .env
+```
+
+Then edit `.env` and add your actual values:
 
 ```bash
 # Required: Add your OpenAI API key
